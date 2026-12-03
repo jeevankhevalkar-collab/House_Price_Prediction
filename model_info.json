@@ -1,0 +1,9 @@
+{
+    "best_model": "Logistic Regression",
+    "best_f1_score": 0.9602852049910874,
+    "classes": [
+        "Low",
+        "Medium",
+        "High"
+    ]
+}
