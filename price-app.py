@@ -22,15 +22,27 @@ st.write("Predict house price categories using Machine Learning Classification M
 
 # 2. FILE PATHS
 
+
+# 2. FILE PATHS
+
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
-MODEL_PATH = os.path.join(BASE_DIR, "models", "best_model.pkl")
+MODEL_PATH = os.path.join(
+    BASE_DIR, "best_model.pkl"
+)
 
-INFO_PATH = os.path.join(BASE_DIR, "models", "model_info.json")
+INFO_PATH = os.path.join(
+    BASE_DIR, "model_info.json"
+)
 
-DATA_PATH = os.path.join(BASE_DIR, "house_price_regression_dataset.csv")
+DATA_PATH = os.path.join(
+    BASE_DIR, "house_price_regression_dataset.csv"
+)
 
-COMPARISON_PATH = os.path.join(BASE_DIR, "models", "model_comparison.csv")
+COMPARISON_PATH = os.path.join(
+    BASE_DIR, "model_comparison.csv"
+)
+
 
 
 # 3. FEATURE COLUMNS
